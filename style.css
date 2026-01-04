@@ -1,0 +1,300 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+body{
+    background-color: #0D0D10;
+}
+.arrow{
+    height: 45px;
+    width: 45px;
+    position: fixed;
+    font-size: 15px;
+    bottom: 50px;
+    right: 15px;
+    color: #06e2ff;
+    background-color: rgba(0, 119, 135, 0.533);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding-top: 15px;
+}
+a{
+    color: #06e2ff;
+    text-decoration: none;
+}
+.navbar{
+    height: 90px;
+    width: 1512px;
+    background-color: #09090B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    border-bottom:1px solid gray ;
+}
+.input{
+    height: 40px;
+    width: 550px;
+    color: gray;
+    background-color: #18181B;
+    font-size: 1.6rem;
+    line-height: 65px;
+    border-radius: 15px;
+    border: none;
+    padding-left: 20px;
+}
+.button{
+    height: 40px;
+    width: 90px;
+    background-color: #FF6900;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 15px;
+}
+.magni{
+    width: 40px;
+    height: 40px;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #18181B;
+
+}
+.searchitens{
+    width: 680px;
+    height:40px ;
+}
+.searchitens::after{
+    border: 2px solid #FF6900;
+}
+/*--------------------------------------- Main page-------------------------------- */
+.mainpage{
+    height: 600px;
+    width: 1513px;
+    background-color: #09090B;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding-top: 110px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 in one line */
+    gap: 16px;
+    margin-top: 20px;
+}
+.img{
+    width: 382px;
+    height: 551px;
+    background-color: #18181B;
+    border-radius: 14px;
+    margin-left: 150px;
+    margin-right: 200px;
+}
+img{
+    height: 100%;
+    width: 100%;
+    border-radius: 14px;
+}
+.typeeeeeeeeeeeeeeeeeeeeeeeeeeeeee{
+    color: #636262;
+    font-size: 12px;
+}
+.moviename{
+    color: rgb(255, 255, 255);
+    font-size: 48px;
+    margin-right: 100px;
+}
+.gerne{
+    background: #1c2230;
+    height: 40px;
+    width: fit-content;
+    border-radius: 15px;
+    font-size: 14px;
+    line-height: 40px;
+    font-weight: 300;
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 14px;
+    margin-right: 20px;
+}
+.discription{
+    color: white;
+    height: fit-content;
+    max-width: 600px;
+    line-height: 1.6;
+}
+.card{
+    font-size: 1.5rem;
+    background-color: #1c2230;
+    color: #FF6900;
+    height: 90px;
+    width: 212px;
+    line-height: 90px;
+    padding-left: 10px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+}
+.icon{
+    margin-right: 10px;
+}
+label{
+    font-size: 12px;
+    color: gray;
+}
+.p{
+    color: white;
+    font-weight: 400;
+    font-size: 15px;
+}
+.moviedetail{
+    display: flex;
+    flex-direction:column;
+    gap: 20px;
+    color: #fff;
+    max-width: 700px;
+}
+.infocards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 in one line */
+    gap: 16px;
+    margin-top: 10px;
+}
+nishu{
+    font-size: 20px;
+    color: #636262;
+}
+.income{
+    height: 90px;
+    width: 700px;
+    background-color: #1c2230;
+    border-radius: 15px;
+    display: flex;
+}
+.dollar{
+    color: white;
+    font-size: 2rem;
+    height: 70px;
+    width: 70px;
+    border-radius: 100%;
+    background-color: green;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 90px;
+    margin-top: 10px;
+    margin-left: 40px;
+}
+.space{
+    line-height: 90px;
+    margin-top: 0px;
+    margin-left: 30px;
+    font-size: 17px;
+}
+.boxoffice{
+    margin-top: 0px;
+    line-height: 90px;
+}
+.a{
+    line-height: 90px;
+    font-size:20px;
+}
+.size{
+    font-size: larger;
+    margin-left: 10px;
+}
+/* ----------------------------------------------------------Celebrities---------------------------------------- */
+.page2{
+    background-color: #0D0D10;
+    width: 1354px;
+    height: fit-content;
+    padding-top: 70px;
+    padding-left: 160px;
+}
+.title1{
+    font-size: 30px;
+    font-weight: 900;
+    margin-top: 0px;
+    margin-left: 0px;
+    width: fit-content;
+    height: fit-content;
+    color: white;
+}
+.card2{
+    height: 70px;
+    width: 290px;
+    background-color: #1c2230;
+    border-radius: 15px;
+    padding-left: 30px;
+    padding-top: 15px;
+    display: inline-block;
+    margin-right: 20px;
+    margin-top: 30px;
+}
+.text2{
+    color: white;
+    font-size: 18px;
+    margin-top: 7px;
+}
+.b{
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.act{
+    height: fit-content;
+    width: fit-content;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: inline-block;
+    margin-top: 0px;
+    margin-right: 50px;
+    margin-bottom: 50px;
+}
+.circle img{
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+}
+.c{
+    margin-left: 0px;
+}
+.d{
+    margin-left: 0px;
+}
+/* ----------------------------------------------------------Awards---------------------------------------- */
+.page3{
+    height: 350px;
+    width: 1513px;
+    background-color: #09090B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 150px;
+    width: 1000px;
+    background-color: #18181B;
+    border-radius: 24px;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;   
+    align-items: center;
+    text-align: center;
+    gap: 20px;     
+}
+.e{
+    font-size: 40px;
+    color: #FF6900;
+}
+.f{
+    color: white;
+}
+.awards{
+    color: #636262;
+}

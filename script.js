@@ -1,4 +1,4 @@
-const API = "a9cc1d1d"
+const API = "YOUR_API_KEY"
 
 const form = document.querySelector("form")
 form.addEventListener("submit", (evt) => {
